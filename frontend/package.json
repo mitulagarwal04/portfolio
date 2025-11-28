@@ -1,0 +1,9 @@
+{
+  "name": "super-mitul-bros",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "serve public"
+  },
+  "dependencies": {}
+}
+    
